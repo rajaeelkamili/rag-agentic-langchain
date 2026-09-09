@@ -1,0 +1,13 @@
+Procédure de sécurité — Zone de stockage de produits chimiques
+
+1. Accès et équipement de protection
+Toute personne entrant dans la zone de stockage doit porter un équipement de protection individuelle complet : gants résistants aux produits chimiques, lunettes de protection, et combinaison étanche. L'accès est interdit sans badge d'autorisation valide.
+
+2. Manipulation des fûts
+Les fûts doivent être déplacés uniquement à l'aide de chariots élévateurs certifiés pour charges dangereuses. Ne jamais empiler plus de deux fûts sans support de rack homologué. Vérifier l'étiquetage avant toute manipulation.
+
+3. Procédure en cas de fuite
+En cas de fuite détectée : évacuer immédiatement la zone, activer l'alarme, ne pas tenter de colmater sans formation adéquate. Contacter l'équipe HSE au poste 4471. Utiliser le kit d'absorption uniquement si formé et si le produit est identifié comme non volatil.
+
+4. Ventilation et surveillance
+Les capteurs de gaz doivent être vérifiés au début de chaque poste. Toute alarme de niveau 2 ou supérieur impose l'évacuation immédiate sans attendre confirmation.

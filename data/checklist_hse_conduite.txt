@@ -1,0 +1,13 @@
+Checklist HSE — Poste de conduite unité acide phosphorique
+
+1. Avant démarrage
+Vérifier la pression des lignes d'alimentation, contrôler l'absence de fuite visible sur les joints, s'assurer que les vannes de sécurité sont en position ouverte, confirmer la disponibilité de l'équipe d'intervention.
+
+2. Pendant l'opération
+Surveiller en continu la température du réacteur (seuil critique : 85°C). Enregistrer les relevés toutes les heures. Toute variation de plus de 10% par rapport à la valeur nominale doit être signalée immédiatement au chef de poste.
+
+3. Incident et arrêt d'urgence
+En cas de dépassement de seuil critique, déclencher l'arrêt d'urgence via le bouton rouge de la salle de contrôle. Rédiger un rapport d'incident dans les 2 heures suivant l'événement, en précisant l'heure, la nature de l'anomalie, et les actions entreprises.
+
+4. Fin de poste
+Transmettre la checklist complétée à l'équipe suivante. Signaler tout équipement nécessitant une maintenance préventive.

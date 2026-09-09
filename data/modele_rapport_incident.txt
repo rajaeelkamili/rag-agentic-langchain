@@ -1,0 +1,18 @@
+Rapport d'incident type — Modèle de compilation
+
+Un rapport d'incident doit contenir les sections suivantes :
+
+1. Identification
+Date, heure, lieu précis (atelier, zone), équipe présente, nom du rédacteur.
+
+2. Description de l'incident
+Nature de l'événement (fuite, alarme, panne équipement, dépassement de seuil), séquence des événements dans l'ordre chronologique, personnes impliquées.
+
+3. Actions immédiates entreprises
+Mesures prises sur le moment : évacuation, arrêt d'urgence, notification de l'équipe HSE, premiers secours si nécessaire.
+
+4. Cause probable
+Analyse préliminaire de la cause (défaillance matérielle, erreur humaine, condition externe). Une analyse approfondie (5 pourquoi ou Ishikawa) doit suivre dans les 48h pour les incidents de gravité modérée ou élevée.
+
+5. Actions correctives recommandées
+Mesures à mettre en place pour éviter la récurrence, avec responsable et échéance assignés.
