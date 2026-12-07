@@ -1,6 +1,8 @@
 # RAG & agentic AI with LangChain
 
-Refaire, avec LangChain, l'équivalent du co-pilote agentique construit pendant le stage OCP Jorf Lasfar, pour comparer une implémentation custom à un framework standard du marché.
+> **English summary.** Hybrid RAG (BM25 and a vector index) and an agent that decides by itself which tool to call, built with LangChain and a small local model (Qwen2.5 through Ollama). It re-implements the architecture of an agentic co-pilot from my internship, to compare a custom pipeline with a standard framework.
+
+Réimplémentation, avec LangChain, de l'architecture du co-pilote agentique conçu pendant le stage OCP Jorf Lasfar, pour comparer une implémentation custom à un framework standard du marché.
 
 ## Objectif
 
