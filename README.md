@@ -1,5 +1,7 @@
 # RAG & agentic AI with LangChain
 
+[![CI](https://github.com/rajaeelkamili/rag-agentic-langchain/actions/workflows/ci.yml/badge.svg)](https://github.com/rajaeelkamili/rag-agentic-langchain/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.11-blue) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 > **English summary.** Hybrid RAG (BM25 and a vector index) and an agent that decides by itself which tool to call, built with LangChain and a small local model (Qwen2.5 through Ollama). It re-implements the architecture of an agentic co-pilot from my internship, to compare a custom pipeline with a standard framework.
 
 Réimplémentation, avec LangChain, de l'architecture du co-pilote agentique conçu pendant le stage OCP Jorf Lasfar, pour comparer une implémentation custom à un framework standard du marché.
@@ -10,6 +12,15 @@ Réimplémentation, avec LangChain, de l'architecture du co-pilote agentique con
 - Construire un agent capable de choisir lui-même entre plusieurs outils selon la question posée (recherche documentaire vs génération de checklist)
 
 ## Architecture
+
+```mermaid
+flowchart LR
+  Q[Question] --> A[Agent LangChain<br/>Qwen2.5 3B via Ollama]
+  A -->|search_hse_documents| R[Hybrid retrieval<br/>BM25 + FAISS]
+  A -->|generate_incident_checklist| C[Structured generation]
+  R --> G[Grounded answer]
+  C --> G
+```
 
 **Partie 1 — Retrieval (`src/retrieval.py`, testable sans LLM)**
 - Chargement et chunking de documents (`RecursiveCharacterTextSplitter`)
