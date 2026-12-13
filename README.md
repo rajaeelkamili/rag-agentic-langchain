@@ -32,6 +32,10 @@ flowchart LR
 - `create_agent` de LangChain orchestre la décision : l'agent choisit lui-même quel outil appeler selon la requête
 - Modèle : Qwen2.5 3B via Ollama (même modèle que le co-pilote OCP)
 
+## Exemple de sortie (retrieval, sans LLM)
+
+![Sortie réelle de retrieval.py](docs/retrieval-output.webp)
+
 ## Comparaison avec l'implémentation OCP
 
 | | Custom (OCP) | LangChain (ce projet) |
