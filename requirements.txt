@@ -5,4 +5,3 @@ langchain-ollama
 faiss-cpu
 rank_bm25
 scikit-learn
-unstructured
