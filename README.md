@@ -61,6 +61,15 @@ python retrieval.py
 # 3. python agent.py
 ```
 
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
+
+Les tests tournent aussi dans la CI à chaque push. Ils vérifient que le bon document est retrouvé pour chaque question type, sans LLM.
+
 ## Prochaines améliorations possibles
 
 - Remplacer les embeddings TF-IDF par des embeddings neuronaux locaux (`nomic-embed-text` via Ollama)

@@ -1,21 +1,20 @@
 """
-Projet 4 (partie 2/2) — Agent avec outils, orchestré via LangChain + Ollama.
+RAG avec LangChain (partie 2/2) : agent avec outils, via Ollama.
 
-A LANCER CHEZ TOI (pas dans le sandbox) :
+Prérequis :
     1. Installer Ollama : https://ollama.com
-    2. `ollama pull qwen2.5:3b`   (même modèle que ton co-pilote OCP)
-    3. `ollama serve`             (généralement lancé automatiquement)
-    4. `python agent.py`
+    2. ollama pull qwen2.5:3b
+    3. python agent.py
 
-Ce script construit un agent qui décide LUI-MEME quel outil utiliser
-selon la question posée -- c'est la différence entre RAG simple
-(partie 1) et système agentic : l'agent orchestre plusieurs capacités.
+L'agent choisit lui-même l'outil adapté à la question : recherche
+documentaire ou checklist d'incident.
 """
+
 
 from langchain_ollama import ChatOllama
 from langchain_core.tools import tool
 from langchain.agents import create_agent
-from retrieval import hybrid_retriever  # réutilise le retriever de la partie 1
+from retrieval import hybrid_retriever, source_name
 
 
 # OUTIL 1 : recherche documentaire (le RAG de la partie 1, exposé comme outil)
@@ -26,7 +25,7 @@ def search_hse_documents(query: str) -> str:
     modèles de rapport d'incident."""
     results = hybrid_retriever.invoke(query)
     return "\n\n".join(
-        f"[{r.metadata['source'].split('/')[-1]}] {r.page_content}"
+        f"[{source_name(r)}] {r.page_content}"
         for r in results[:3]
     )
 
